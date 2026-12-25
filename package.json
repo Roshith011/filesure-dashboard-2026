@@ -1,0 +1,24 @@
+{
+  "name": "filesure-mca-story",
+  "version": "1.0.0",
+  "description": "Data-processing layer that turns fictional Indian company MCA filings into a verified business story.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "analyze": "node scripts/run-analysis.js",
+    "test": "node --test tests/processFilings.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "vite": "^8.4.6"
+  }
+}
